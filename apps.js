@@ -98,6 +98,6 @@ window.OUR_APPS = [
       ["YouTube에서 만든 앱인가요?", "아니에요. 개인이 만든 비공식 앱이고 YouTube, Google과 관계가 없어요."],
       ["로그인하면 뭐가 달라지나요?", "YouTube Music 재생목록을 가져올 수 있어요. 다만 비공식 방식이라 계정이 제한될 수 있고, 들은 곡이 계정의 시청 기록에 남아요."]
     ],
-    credits: "Laya와 NewPipe Extractor의 코드를 사용해요 (GPL-3.0)."
+    credits: "GPL-3.0 오픈소스 ·"
   }
 ];
